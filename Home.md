@@ -1,3 +1,3 @@
 AddWeighted函数
 -
-
+需注意两个融合的Mat需要通道数相等、且尺寸相同。注意进行ROI处理时，使用Rect函数设置基点是先x后y(先width后height)；尽管根据习惯我们先设置row后设置column，但尺寸设定时也是先width后height，即先cols后rows.
